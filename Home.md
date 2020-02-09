@@ -1,0 +1,3 @@
+At an un-conference with the Devs@RTP meetup group in 2019, I volunteered to extemporaneously report on my own readings and personal experiences dealing with my metabolic health.  It was a meager attempt to illustrate that it is possible to personalize a lifestyle modification that mitigates the progression of symptoms.  The response was generally positive.  I believe a few people in the audience received useful pointers.
+
+I began the 42 repository, and writing the associated Wiki, in an attempt to follow up on this positive response. Also because I enjoy writing in Markdown, and I don't really like PowerPoint or similar formats that much. 
