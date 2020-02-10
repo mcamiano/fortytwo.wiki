@@ -1,3 +1,5 @@
+The [Shewhart Cycle]() more popularly known as the PDCA (plan–do–check–act) cycle, is a management method for accommodating control with continuous improvement in an on-going process. There are variations that splits a step of the cycle to articulate observation or study and adjustment, but in all cases the cycle is driven by a need to respond to empirical evidence in a timely manner. 
+
 
 The [Shewhart Chart](https://en.wikipedia.org/wiki/Control_chart)
 
