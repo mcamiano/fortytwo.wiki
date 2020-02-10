@@ -2,6 +2,8 @@ At an un-conference with the Devs@RTP meetup group in 2019, I volunteered to ext
 
 I began the FortyTwo repository, and writing the associated Wiki, in an attempt to follow up on this positive response. Also because I enjoy writing in Markdown, and I don't really like PowerPoint or similar formats that much. 
 
+You may want to [Start Here](Start-Here)
+
 
 ## About the name
 
